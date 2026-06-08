@@ -1,0 +1,36 @@
+{
+  "timeRange": "3months",
+  "generatedAt": "13/05/2026, 22:38:39",
+  "overview": {
+    "totalApplications": 1234,
+    "completedApplications": 856,
+    "processingApplications": 234,
+    "pendingApplications": 144,
+    "totalUsers": 2456,
+    "activeUsers": 1823,
+    "revenue": 45678,
+    "growth": 12.5
+  },
+  "topServices": [
+    {
+      "name": "Domicile Certificate",
+      "count": 456,
+      "percentage": 37
+    },
+    {
+      "name": "Driving License",
+      "count": 345,
+      "percentage": 28
+    },
+    {
+      "name": "CFC Services",
+      "count": 234,
+      "percentage": 19
+    },
+    {
+      "name": "Other Services",
+      "count": 199,
+      "percentage": 16
+    }
+  ]
+}
